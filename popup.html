@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>超星慕课自动连播助手</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="图标" class="logo">
+        <div>
+          <h1 class="title">超星慕课自动连播助手</h1>
+          <p class="subtitle">播放结束自动衔接下一视频 / 小节</p>
+        </div>
+      </div>
+      <span class="badge">v1.0</span>
+    </header>
+
+    <main class="panel">
+      <label class="row">
+        <div class="row-text">
+          <span class="row-title">启用自动连播</span>
+          <span class="row-desc">当前视频结束后自动跳转下一个</span>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="enabled">
+          <span class="slider"></span>
+        </div>
+      </label>
+
+      <label class="row">
+        <div class="row-text">
+          <span class="row-title">切换后自动点击播放</span>
+          <span class="row-desc">进入任意有视频的页面后自动开始播放</span>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="autoPlayNext">
+          <span class="slider"></span>
+        </div>
+      </label>
+
+      <label class="row">
+        <div class="row-text">
+          <span class="row-title">无视频页面自动切换下一节</span>
+          <span class="row-desc">确认当前页无视频后自动倒计时进入下一节</span>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="autoSkipNoVideo">
+          <span class="slider"></span>
+        </div>
+      </label>
+
+      <label class="row">
+        <div class="row-text">
+          <span class="row-title">自动播放被拦截时静音起播</span>
+          <span class="row-desc">避免浏览器限制导致停在第一帧</span>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="muteFallback">
+          <span class="slider"></span>
+        </div>
+      </label>
+
+      <label class="row">
+        <div class="row-text">
+          <span class="row-title">在学习页面显示状态浮窗</span>
+          <span class="row-desc">右下角显示进度、倒计时与手动下一节</span>
+        </div>
+        <div class="switch">
+          <input type="checkbox" id="showHud">
+          <span class="slider"></span>
+        </div>
+      </label>
+
+      <div class="slider-group">
+        <div class="slider-header">
+          <span class="row-title">切换前倒计时</span>
+          <span class="delay-value"><strong id="delayValue">3</strong> 秒</span>
+        </div>
+        <input type="range" id="delaySeconds" min="0" max="15" step="1" value="3">
+        <div class="range-marks">
+          <span>0 秒（立即）</span>
+          <span>15 秒</span>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="save-tip" id="saveTip">设置已自动保存，并实时同步到学习页面</div>
+      <div class="note">可自由开关无视频页自动跳过；插件仅处理播放与切节，不会自动答题或修改进度。</div>
+    </footer>
+  </div>
+
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

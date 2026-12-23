@@ -1,0 +1,63 @@
+{
+  "manifest_version": 3,
+  "name": "超星慕课自动连播助手",
+  "version": "1.0.0",
+  "description": "超星/学习通慕课当前视频播放结束后自动切换到下一个视频或下一小节并继续播放，附带简洁的进度浮窗与快捷控制。",
+  "permissions": [
+    "storage"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "超星慕课自动连播助手",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.chaoxing.com/*",
+        "*://*.xueyinonline.com/*"
+      ],
+      "js": [
+        "defaults.js",
+        "content.js"
+      ],
+      "css": [
+        "hud.css"
+      ],
+      "all_frames": true,
+      "match_about_blank": true,
+      "match_origin_as_fallback": true,
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "*://*/mycourse/studentstudy*",
+        "*://*/knowledge/cards*",
+        "*://*/ananas/modules/video/*"
+      ],
+      "exclude_matches": [
+        "*://*.chaoxing.com/*",
+        "*://*.xueyinonline.com/*"
+      ],
+      "js": [
+        "defaults.js",
+        "content.js"
+      ],
+      "css": [
+        "hud.css"
+      ],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
