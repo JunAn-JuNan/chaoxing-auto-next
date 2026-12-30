@@ -61,3 +61,9 @@ chaoxing-auto-next/
 ├─ icons/          # 16 / 48 / 128 扩展图标
 └─ README.md       # 使用说明
 ```
+
+<!-- mergereef:begin -->
+
+[![MergeReef · contributor aquarium](.mergereef/reef.svg)](https://github.com/JunAn-JuNan/MergeReef)
+
+<!-- mergereef:end -->
