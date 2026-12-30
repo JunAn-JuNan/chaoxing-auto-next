@@ -64,6 +64,8 @@ chaoxing-auto-next/
 
 <!-- mergereef:begin -->
 
-[![MergeReef · rainforest · commit authors](.mergereef/reef.svg)](https://junan-junan.github.io/MergeReef/?view=1&repo=JunAn-JuNan%2Fchaoxing-auto-next&mode=commits&theme=rainforest&pool=native&seed=3)
+[![MergeWild · rainforest · commit authors](.mergereef/reef.svg "@JunAn-JuNan Commit 72fc304")](https://junan-junan.github.io/MergeReef/?view=1&repo=JunAn-JuNan%2Fchaoxing-auto-next&mode=commits&theme=rainforest&pool=native&seed=3)
+
+[![@JunAn-JuNan](.mergereef/animals/macaw.svg "@JunAn-JuNan · Commit 72fc304")](https://github.com/JunAn-JuNan "@JunAn-JuNan · Commit 72fc304")
 
 <!-- mergereef:end -->
