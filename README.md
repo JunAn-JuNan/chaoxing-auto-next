@@ -64,6 +64,6 @@ chaoxing-auto-next/
 
 <!-- mergereef:begin -->
 
-[![MergeReef · contributor aquarium](.mergereef/reef.svg)](https://github.com/JunAn-JuNan/MergeReef)
+[![MergeReef · rainforest · commit authors](.mergereef/reef.svg)](https://junan-junan.github.io/MergeReef/?view=1&repo=JunAn-JuNan%2Fchaoxing-auto-next&mode=commits&theme=rainforest&pool=native&seed=3)
 
 <!-- mergereef:end -->
